@@ -6,7 +6,7 @@ CIP Group 17 can edit pages, review photos and propose changes here. The coopera
 
 ## Work with the final site
 
-The live Weikyllang page features the five-photo walk. Use the Spot and Event template drafts to add listings. Mustar can publish approved changes directly in WordPress.
+The live Weikyllang page features the five-photo walk. The homepage and trek use the WordPress Cover block’s fixed background for scrolling. Keep the background photo selected at full size. [Download the 27 full-resolution photos](media/photo-originals.md). Use the Spot and Event template drafts to add listings. Mustar can publish approved changes directly in WordPress.
 
 [Invite a WordPress editor](https://laitmawrohramkheng.wordpress.com/wp-admin/users.php) · [Manage GitHub collaborators](https://github.com/alphazonix/laitmawroh-ramkheng-website/settings/access) · [Editor handbook (sign-in required)](https://laitmawrohramkheng.wordpress.com/website-handbook/)
 
