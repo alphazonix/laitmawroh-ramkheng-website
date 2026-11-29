@@ -4,6 +4,12 @@ CIP Group 17 can edit pages, review photos and propose changes here. The coopera
 
 [Visit the public website](https://laitmawrohramkheng.wordpress.com/) · [Open WordPress](https://laitmawrohramkheng.wordpress.com/wp-admin/) · [Mustar’s one-page guide](guides/mustar-one-page.pdf)
 
+## Work with the final site
+
+The live Weikyllang page features the five-photo walk. Use the Spot and Event template drafts to add listings. Mustar can publish approved changes directly in WordPress.
+
+[Invite a WordPress editor](https://laitmawrohramkheng.wordpress.com/wp-admin/users.php) · [Manage GitHub collaborators](https://github.com/alphazonix/laitmawroh-ramkheng-website/settings/access) · [Editor handbook (sign-in required)](https://laitmawrohramkheng.wordpress.com/website-handbook/)
+
 ## Start here
 
 | I want to… | Open |
