@@ -1,0 +1,36 @@
+name: Website change
+description: Suggest a spot, product, event, photo or correction for the cooperative website.
+title: "[Website] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: What needs updating?
+      options:
+        - Trek or viewpoint
+        - Product
+        - Event
+        - Directions or stays
+        - Photo or caption
+        - Menu, layout or another page
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or item name
+      placeholder: Potato chips
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Wording or change to review
+      description: For a product, include its confirmed flavour, pack size and status. For an event, include the confirmed date and place.
+    validations:
+      required: true
+  - type: input
+    id: material
+    attributes:
+      label: Supporting photo or source
+      description: Add a repository filename, a public source, or the person who confirmed the details.

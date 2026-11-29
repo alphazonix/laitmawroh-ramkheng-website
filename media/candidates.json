@@ -1,0 +1,74 @@
+[
+  {
+    "file": "candidates/trees-and-ferns.webp",
+    "source_stem": "65620",
+    "alt": "Ferns and a rust-coloured tree frame a view of the hills.",
+    "width": 540,
+    "height": 720,
+    "bytes": 104274
+  },
+  {
+    "file": "candidates/sun-above-the-ridge.webp",
+    "source_stem": "65628",
+    "alt": "Sunlight rises over the outline of a wooded ridge.",
+    "width": 735,
+    "height": 980,
+    "bytes": 52920
+  },
+  {
+    "file": "candidates/open-valley.webp",
+    "source_stem": "65631",
+    "alt": "A green valley beyond the plants at the edge of the slope.",
+    "width": 660,
+    "height": 880,
+    "bytes": 99442
+  },
+  {
+    "file": "candidates/water-on-moss.webp",
+    "source_stem": "65637",
+    "alt": "Water runs over sunlit moss and ferns on a rock face.",
+    "width": 540,
+    "height": 720,
+    "bytes": 102922
+  },
+  {
+    "file": "candidates/turquoise-pool.webp",
+    "source_stem": "65639",
+    "alt": "A turquoise pool below the falls, framed by leaves.",
+    "width": 540,
+    "height": 720,
+    "bytes": 109442
+  },
+  {
+    "file": "candidates/water-at-the-pools-edge.webp",
+    "source_stem": "65641",
+    "alt": "Small cascades flow into a clear pool over rounded stones.",
+    "width": 880,
+    "height": 660,
+    "bytes": 107792
+  },
+  {
+    "file": "candidates/waterfall-and-pool.webp",
+    "source_stem": "65642",
+    "alt": "A waterfall drops into a green pool between wooded slopes.",
+    "width": 600,
+    "height": 800,
+    "bytes": 109272
+  },
+  {
+    "file": "candidates/waterfall-above-the-rocks.webp",
+    "source_stem": "65647",
+    "alt": "A waterfall descends between green slopes into a rocky basin.",
+    "width": 600,
+    "height": 800,
+    "bytes": 112734
+  },
+  {
+    "file": "candidates/trees-at-dusk.webp",
+    "source_stem": "65704",
+    "alt": "Three trees silhouetted against the yellow evening sky.",
+    "width": 735,
+    "height": 980,
+    "bytes": 18070
+  }
+]
