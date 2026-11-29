@@ -2,6 +2,8 @@
 
 [Ask about a guided walk](https://laitmawrohramkheng.wordpress.com/contact/) · [How to reach the village](https://laitmawrohramkheng.wordpress.com/how-to-reach/)
 
+[Download the five-page phone preview](weikyllang-mobile-story.pdf) to review the sequence offline.
+
 ## The hillside fields
 
 ![A small shed above rows of cultivated ground on a hillside.](../media/published/weikyllang-cultivated-hillside.webp)
