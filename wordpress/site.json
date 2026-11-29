@@ -1,0 +1,17 @@
+{
+  "public_url": "https://laitmawrohramkheng.wordpress.com/",
+  "name": "Laitmawroh Ramkheng",
+  "tagline": "Community-guided treks and village products in Meghalaya’s East Khasi Hills.",
+  "timezone": "Asia/Kolkata",
+  "theme": {
+    "stylesheet": "pub/assembler",
+    "name": "Assembler"
+  },
+  "homepage_id": 30,
+  "navigation_id": 40,
+  "custom_styles": {
+    "settings": {},
+    "styles": {}
+  },
+  "export_date": "2026-11-29"
+}
